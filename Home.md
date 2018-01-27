@@ -51,3 +51,5 @@ Installation instructions for Faust itself can be found in its README. Basically
 That requires Xcode and its command line utilities of course, but I guess that you have these up and running already. If not then you can find some instructions on the MacPorts website: https://guide.macports.org/#installing.xcode
 
 I hope I’m not presuming too much when I expect this to be possible. Sure it’s possible, it just needs some setting up. We even have a version of Faust in MacPorts, but it’s outdated at this point (mea culpa, I hope that I get around updating it over the weekend).
+
+## How do I ?
