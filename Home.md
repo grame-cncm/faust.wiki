@@ -1,5 +1,15 @@
 # Welcome to the Faust FAQ
 
+## How do I report bugs?
+
+Faust's bug tracker is here: https://github.com/grame-cncm/faust/issues
+
+Note that for a bug report to be useful, you'll have to describe *very* precisely what the problem is and the "baby steps" the developers need to follow in order to reproduce your problem. Also important is a minimal example (e.g., Faust dsp file) showing the problem, as well as information on your system (which OS, which Faust version, chosen architecture or faust2xxx script, etc.). Stick to what the facts are; blind guesses at what the root cause of a bug might be usually won't be helpful, unless you're a fairly proficient developer yourself and know the Faust sources pretty well.
+
+This may sound tedious (it is), but a good bug report goes a long way towards solving the bug. If you don't provide enough detail, then someone from the developer team will often ask for it (at least if the bug seems interesting or important enough), so be prepared to answer their questions.
+
+Reporting and resolving bugs is one of the most important corner stones of any open source project. If you're new to all this and haven't communicated with open source developers before, then it pays off to familiarize yourself with this rather technical form of communication so that you can use it effectively. One classic introduction is Eric S. Raymond's [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html) which isn't about bug reports per se, but discusses at length how to properly ask technical questions of all sorts and thus is applicable in this context.
+
 ## How to compile faust to vst2 on OS X?
 
 **Albert Graef answer (01/27/2018)**
