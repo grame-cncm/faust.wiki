@@ -33,6 +33,6 @@ Using the [MSYS2](http://www.msys2.org/) environment, building steps on Windows 
 	make
 	sudo make install
 
-For other environments or options, go to the `build` folder and see the [build/README.md](build/README.md) file.
+For other environments or options, go to the `build` folder and see the [build/README.md](https://github.com/grame-cncm/faust/blob/master-dev/README.md) file.
 
 ----
