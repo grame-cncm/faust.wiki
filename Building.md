@@ -16,7 +16,7 @@ To understand how the different generation steps work, it is recommended to read
 Note that a standard `Makefile` is provided, that is actually an overlay over cmake. Thus you can use the `make` commands as well as `cmake` commands, the latter providing more control over the building steps.
 
 
-* [Building steps](./build/steps)
-* [Compiling using make or cmake](./build/compile)
+* [Building steps](steps)
+* [Compiling using make or cmake](compile)
 
 ----
