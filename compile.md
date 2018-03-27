@@ -2,7 +2,7 @@
 Compiling using make or cmake
 ======================================================================
 
-Once your project has been generated (see [Building steps](build/steps)), the default is to compile all the targets that are included in the project.
+Once your project has been generated (see [Building steps](steps)), the default is to compile all the targets that are included in the project.
 Thus, typing `make` will build the faust compiler, the OSC static library and the HTTP static library when these 3 components are included in your project.
 
 ### Single targets always supported
@@ -12,10 +12,10 @@ Single targets are available use `make` or `cmake`. These targets are:
 - `http`: to build the HTTP library
 
 ### Single targets that require a project configuration
-- `staticlib`: to build libfaust library in static mode. Requires to invoke `make configstatic` first.
-- `dynamiclib`: to build libfaust library in dynamic mode. Requires to invoke `make configdynamic` first.
-- `oscdynamic`: to build OSC library in dynamic mode. Requires to invoke `make configoscdynamic` first.
-- `httpdynamic`: to build HTTP library in dynamic mode. Requires to invoke `make confighttpdynamic` first.
+- `staticlib`: to build libfaust library in static mode. Requires to call `make configstatic` first.
+- `dynamiclib`: to build libfaust library in dynamic mode. Requires to call `make configdynamic` first.
+- `oscdynamic`: to build OSC library in dynamic mode. Requires to call `make configoscdynamic` first.
+- `httpdynamic`: to build HTTP library in dynamic mode. Requires to call `make confighttpdynamic` first.
 
 
 ### Targets excluded from all
