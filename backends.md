@@ -4,6 +4,8 @@ Faust backends
 
 The faust compiler can produce various languages on output. Support for these languages is provided using `backends` that may or may not be embedded into the compiler or into the faust libraries. This is intended to simplify the compilation process: some backends (like LLVM) proved to be a bit complex to compile, some others are not supported by all compilers (like the interpreter backend). In addition, selecting only the set of backends to be used, can reduce significantly the size of the resulting binary.
 
+## Selecting your backends
+
 The backends selection is described using `backends files` which are actually cmake files that simply populate the cmake cache. These files are located in the `backends` folder. They consist in a matrix where each line corresponds to a language support and where the columns select (or discard) the corresponding backend for each binary output i.e.:
 - the faust compiler,
 - the libfaust static library,
@@ -33,3 +35,29 @@ $ cmake -C ../backends/backends.cmake ..
 The `-C file` option instructs cmake to populate the cache using the file given as argument.
 
 Note that once the backends have been selected, they won't change unless you specify another backend file.
+
+
+## Review compiled backends
+
+On output of the project generation, cmake prints a list of all the backends that will be compiled for each component. Below you have an example of this output:
+~~~
+-- In target faust: include ASMJS backend
+-- In target faust: include C backend
+-- In target faust: include CPP backend
+-- In target faust: include OCPP backend
+-- In target faust: include WASM backend
+-- In target staticlib: include ASMJS backend
+-- In target staticlib: include C backend
+-- In target staticlib: include CPP backend
+-- In target staticlib: include OCPP backend
+-- In target staticlib: include WASM backend
+-- In target staticlib: include LLVM backend
+-- In target wasmlib: include WASM backend
+-- In target asmjslib: include ASMJS backend
+~~~
+
+Note also that the command `faust -v` prints the list of embedded backends only e.g.:
+~~~
+FAUST : DSP to C, C++, FIR, Java, JavaScript, old C++, Rust, asm.js, WebAssembly (wast/wasm) compiler, Version 2.5.25
+Copyright (C) 2002-2018, GRAME - Centre National de Creation Musicale. All rights reserved.
+~~~
