@@ -10,7 +10,7 @@ The compilation process takes place in 2 phases:
 
 This is the step where you choose what you want to include in your project and to compile in a second step. The faust compiler, the OSC and HTTP libraries are included by default but you can add (or remove) the faust libraries (static or dynamic versions). You can also choose the form of your project : a Makefile, an Xcode or Visual Studio project, or any of the generator provided by cmake on your platform.
 
-You may think of this step as the definition of the targets that will be available from your project. Note that at this step, you also choose the **faust backends** that you want to include in the different components (compiler and faust libraries). See the backends section for more details.
+You may think of this step as the definition of the targets that will be available from your project. Note that at this step, you also choose the **faust backends** that you want to include in the different components (compiler and faust libraries). See the [backends](backends) section for more details.
 
 
 #### The project form and location
@@ -53,40 +53,6 @@ $ cmake -DINCLUDE_STATIC=[on/off] ..
 ~~~
 
 You can have a look at the Makefile to see the correspondence between the make targets and the cmake equivalent call. Note that since cmake is a state machine, it'll keep all the current settings (i.e. the values of the cmake variables) unless specified with new values.
-
-
-### Faust backends
-The faust compiler can produce various languages on output. Support for these languages is provided using `backends` that may or may not be embedded into the compiler or into the faust libraries. This is intended to simplify the compilation process: some backends (like LLVM) proved to be a bit complex to compile, some others are not supported by all compilers (like the interpreter backend). In addition, selecting only the set of backends to be used, can reduce significantly the size of the resulting binary.
-
-The backends selection is described using `backends files` which are actually cmake files that simply populate the cmake cache. These files are located in the `backends` folder. They consist in a matrix where each line corresponds to a language support and where the columns select (or discard) the corresponding backend for each binary output i.e.:
-- the faust compiler,
-- the libfaust static library,
-- the libfaust dynamic library,
-- the faust asmjs library,
-- the faust wasm library
-
-For example, the following selects the ASMJS backend for the asmjs library, the cpp backend for the compiler and the faust static and dynamic libraries and discards the interpreter backend.
-~~~
-set ( ASMJS_BACKEND  ASMJS                    CACHE STRING  "Include ASMJS backend" FORCE )
-set ( CPP_BACKEND    COMPILER STATIC DYNAMIC  CACHE STRING  "Include CPP backend"       FORCE )
-set ( INTERP_BACKEND OFF                      CACHE STRING  "Include INTERPRETER backend" FORCE )
-~~~
-
-A `BACKENDS` option is provided to select a backend file using `make` e.g.:
-~~~
-$ make BACKENDS=backends.cmake
-~~~
-By default the selected backends are taken from `backends.cmake`
-Note that make always looks for the backend files in the `backends` folder.
-
-You can get similar results using direct cmake invocation:
-~~~
-$ cd faustdir
-$ cmake -C ../backends/backends.cmake ..
-~~~
-The `-C file` option instructs cmake to populate the cache using the file given as argument.
-
-Note that once the backends have been selected, they won't change unless you specify another backend file.
 
 
 ### Re-generate the project

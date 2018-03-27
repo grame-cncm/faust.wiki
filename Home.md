@@ -1,4 +1,4 @@
-Welcome to the INScore wiki!
+Welcome to the FAUST wiki!
 =============================
 
 Content
@@ -6,6 +6,9 @@ Content
 
 * [Building instructions: the simple way](BuildingSimple)
 * [Building instructions: the advanced way](Building)
+  * [Building steps](steps)
+  * [Faust backends](backends)
+  * [Compiling](compile)
 * [Building instructions: using docker](BuildingDocker)
 * [Contribution guidelines](Contributing)
 * [Frequently Asked Questions](Faq)
