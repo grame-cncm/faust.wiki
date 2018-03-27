@@ -96,9 +96,11 @@ The makefile includes a special target to re-generate your project. It allows to
 $ make cmake [your optional options]
 ~~~
 All the above options can be specified when running the `cmake` target (apart the GENERATOR option that can't be changed at cmake level).
+
+Equivalent call with cmake has the following form;
 ~~~
 $ cd faustdir
-$ cmake ..
+$ cmake .. [optional cmake options]
 ~~~
 
 
@@ -106,4 +108,4 @@ $ cmake ..
 - `make verbose` : activates the printing of the exact command that is run at each make step
 - `make silent` : reverts what make verbose did.
 - `make universal` : [MacOSX only] creates universal binaries
-- `make native` : reverts native only binaries (default state).
+- `make native` : [MacOSX only] reverts native only binaries (default state).
