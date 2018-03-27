@@ -4,7 +4,7 @@ Building steps
 
 The compilation process takes place in 2 phases:
 - the project generation
-- [the project compilation](build/compile)
+- [the project compilation](compile)
 
 ## Project generation
 
@@ -97,7 +97,7 @@ $ make cmake [your optional options]
 ~~~
 All the above options can be specified when running the `cmake` target (apart the GENERATOR option that can't be changed at cmake level).
 
-Equivalent call with cmake has the following form;
+Equivalent call with cmake has the following form:
 ~~~
 $ cd faustdir
 $ cmake .. [optional cmake options]
