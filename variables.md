@@ -33,6 +33,7 @@ HTTPDYNAMIC            | off         | _Include Faust HTTPD dynamic library_
 USE_LLVM_CONFIG        | on          | _makes use of llvm-config to scan LLVM settings_
 "                      |             | _when off, cmake try to use llvm-config.cmake (if any)_
 LLVM_CONFIG            | llvm-config | _to use an alternate llvm-config name or path_
+
 These variables are to be passed to cmake using a `-DVARNAME=val` option
 
 
