@@ -20,17 +20,19 @@ GENERATOR | "Unix Makefiles"           | _on Unix like systems_
 BACKENDS  | backends.cmake             | _defines the embedded [backends](backends)_
 
 ### Variables defined at cmake level only
-Name                   | default | comment
------------------------|---------|-----------------------------------------------------
-UNIVERSAL              | off     | MacOSX only: _control universal binaries generation_
-CMAKE_VERBOSE_MAKEFILE | off     | Makefiles only: _control make verbosity_
-INCLUDE_STATIC         | off     | _Include libfaust static library_
-INCLUDE_DYNAMIC        | off     | _Include libfaust dynamic library_
-INCLUDE_OSC            | on      | _Include Faust OSC static library_
-INCLUDE_HTTP           | on      | _Include Faust HTTPD library_
-OSCDYNAMIC             | off     | _Include Faust OSC dynamic library_
-HTTPDYNAMIC            | off     | _Include Faust HTTPD dynamic library_
-
+Name                   | default     | comment
+-----------------------|-------------|--------------------------------------------------------
+UNIVERSAL              | off         | MacOSX only: _control universal binaries generation_
+CMAKE_VERBOSE_MAKEFILE | off         | Makefiles only: _control make verbosity_
+INCLUDE_STATIC         | off         | _Include libfaust static library_
+INCLUDE_DYNAMIC        | off         | _Include libfaust dynamic library_
+INCLUDE_OSC            | on          | _Include Faust OSC static library_
+INCLUDE_HTTP           | on          | _Include Faust HTTPD library_
+OSCDYNAMIC             | off         | _Include Faust OSC dynamic library_
+HTTPDYNAMIC            | off         | _Include Faust HTTPD dynamic library_
+USE_LLVM_CONFIG        | on          | _makes use of llvm-config to scan LLVM settings_
+"                      |             | _when off, cmake try to use llvm-config.cmake (if any)_
+LLVM_CONFIG            | llvm-config | _to use an alternate llvm-config name or path_
 These variables are to be passed to cmake using a `-DVARNAME=val` option
 
 
