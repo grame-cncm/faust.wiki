@@ -14,9 +14,9 @@ Name  | default  |  comment
 FAUSTDIR  | faustdir  | _the project folder name_
 IOSDIR  |  iosdir |  _the project folder name used by the ioslib target only_
 CMAKEOPT  |  -DCMAKE_BUILD_TYPE=Release |  _the project build types_
-  |   |  <i>see [CMAKE_BUILD_TYPE](https://cmake.org/cmake/help/v3.0/variable/CMAKE_BUILD_TYPE.html) in cmake documentation</i>
+ " |   |  <i>see [CMAKE_BUILD_TYPE](https://cmake.org/cmake/help/v3.0/variable/CMAKE_BUILD_TYPE.html) in cmake documentation</i>
 GENERATOR  |  "Unix Makefiles"  |  _on Unix like systems_
-|  "MSYS Makefiles"  |  _on Windows_
+ " |  "MSYS Makefiles"  |  _on Windows_
 BACKENDS |  backends.cmake  |  _defines the embedded [backends](backends)_
 
 
@@ -39,10 +39,10 @@ These variables are to be passed to cmake using a `-DVARNAME=val` option
 Name  | default  |  comment
 --|---|--
 BUILDOPT | --config Release |  _compiles in release mode_
-  |   |  <i>depends on CMAKE_BUILD_TYPE (see CMAKEOPT above)</i>
+"  |   |  <i>depends on CMAKE_BUILD_TYPE (see CMAKEOPT above)</i>
 JOBS  |  -j 4  |  _when using make_
-    |  -jobs 4  |  _with Xcode projects_
-    |  /maxcpucount:4  |  _with MSVC projects_
+ "  |  -jobs 4  |  _with Xcode projects_
+ "  |  /maxcpucount:4  |  _with MSVC projects_
 
 
 ## Variables that control the project installation
@@ -50,5 +50,5 @@ Name  | default  |  comment
 --|---|--
 DESTDIR |  |  _the install destination directory_
 PREFIX  |  /usr/local |   _the install destination prefix on Unix_
-  |  C:\Program Files |   _the install destination prefix on Windows_
-  | | <i>note that the variable is translated into [CMAKE_INSTALL_PREFIX](https://cmake.org/cmake/help/v3.0/variable/CMAKE_INSTALL_PREFIX.html)</i>
+"   |  C:\Program Files |   _the install destination prefix on Windows_
+"   |   | <i>note that the variable is translated into [CMAKE_INSTALL_PREFIX](https://cmake.org/cmake/help/v3.0/variable/CMAKE_INSTALL_PREFIX.html)</i>
