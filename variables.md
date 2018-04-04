@@ -10,11 +10,11 @@ All these variables are defined for cmake but not all of them are exposed by the
 ### Variables defined at Makefile level only
 
 Name      | default                    | comment
-----------|----------------------------|-----------------------------------------------------------------------------------------------------------------------
+----------|----------------------------|-----------------------------------------------------------------------------------
 FAUSTDIR  | faustdir                   | _the project folder name_
 IOSDIR    | iosdir                     | _the project folder name used by the ioslib target only_
 CMAKEOPT  | -DCMAKE_BUILD_TYPE=Release | _the project build types_
-          |                            | <i>see [CMAKE_BUILD_TYPE](https://cmake.org/cmake/help/v3.0/variable/CMAKE_BUILD_TYPE.html) in cmake documentation</i>
+ "        |                            | <i>see [CMAKE_BUILD_TYPE](https://cmake.org/cmake/help/v3.0/variable/CMAKE_BUILD_TYPE.html) in cmake documentation</i>
 GENERATOR | "Unix Makefiles"           | _on Unix like systems_
 "         | "MSYS Makefiles"           | _on Windows_
 BACKENDS  | backends.cmake             | _defines the embedded [backends](backends)_
