@@ -9,6 +9,7 @@ Content
   * [Building steps](steps)
   * [Faust backends](backends)
   * [Compiling](compile)
+  * [Variables references](variables)
 * [Building instructions: using docker](BuildingDocker)
 * [Contribution guidelines](Contributing)
 * [Frequently Asked Questions](Faq)
