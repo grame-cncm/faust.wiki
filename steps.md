@@ -40,7 +40,10 @@ $ cmake .. -G Xcode
 
 ### The project targets
 
-By default, the generated project includes the faust compiler and the OSC and HTTPD static libraries but not the faust static or dynamic libraries.
+Targets included into your projects are specified using a configuration file located in the `targets` folder. The Makefile provides a `TARGETS` option to control these settings. By default, `TARGETS=regular.cmake`, which includes the faust compiler and the OSC and HTTPD static libraries.
+You can freely customize these files or use your own settings file.
+
+#### Obsolete but still maintained 
 The makefile provides specific targets to include these libraries in your project:
 - `make configstatic` : add the libfaust static library to your projects
 - `make configdynamic` : add the libfaust dynamic library to your projects
