@@ -43,19 +43,6 @@ $ cmake .. -G Xcode
 Targets included into your projects are specified using a configuration file located in the `targets` folder. The Makefile provides a `TARGETS` option to control these settings. By default, `TARGETS=regular.cmake`, which includes the faust compiler and the OSC and HTTPD static libraries.
 You can freely customize these files or use your own settings file.
 
-#### Obsolete but still maintained 
-The makefile provides specific targets to include these libraries in your project:
-- `make configstatic` : add the libfaust static library to your projects
-- `make configdynamic` : add the libfaust dynamic library to your projects
-- `make configall` : add the libfaust static and dynamic libraries to your projects
-- `make reset` : restore the default project settings.
-
-Equivalent settings using direct cmake invocation. For example and to add/remove the libfaust static library to/from your project, you can run the following command from your `faustdir`:
-~~~
-$ cmake -DINCLUDE_STATIC=[on/off] ..
-~~~
-
-You can have a look at the Makefile to see the correspondence between the make targets and the cmake equivalent call. Note that since cmake is a state machine, it'll keep all the current settings (i.e. the values of the cmake variables) unless specified with new values.
 
 
 ### Re-generate the project
