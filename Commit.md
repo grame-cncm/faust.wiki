@@ -1,7 +1,7 @@
 Commit guidelines
 -----------------------
 
-GIT commits can be prefixed by:
+For developers, GIT commits can be prefixed by:
 
 - **new:**  to indicate a new feature
 - **deprecated:**  to indicate a removed feature
