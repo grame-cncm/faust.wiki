@@ -13,4 +13,5 @@ Content
 * [Building instructions: using docker](BuildingDocker)
 * [Contribution guidelines](Contributing)
 * [Commit guidelines](Commit)
+* [Release guidelines](Release)
 * [Frequently Asked Questions](Faq)
