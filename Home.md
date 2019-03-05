@@ -12,4 +12,5 @@ Content
   * [Variables references](variables)
 * [Building instructions: using docker](BuildingDocker)
 * [Contribution guidelines](Contributing)
+* [Commit guidelines](Commit)
 * [Frequently Asked Questions](Faq)
