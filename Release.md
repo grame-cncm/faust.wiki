@@ -1,7 +1,7 @@
 Release guidelines
 -----------------------
 
-- release is prepared from the master-dev branch. A release candidate branch is started:
+A release is prepared from the master-dev branch. A release candidate branch is started:
 
 `git checkout master-dev `
 
