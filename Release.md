@@ -27,6 +27,11 @@ Then the release candidate branch can be deleted:
 
 `git branch -d release-2.15.11`
 
+## Faust and FaustLive
+
 - we try to release Faust and FaustLive together at the same time, to keep version coherency in the compilation chain
 - all _install_ and _changelog_ file (for FaustLive and faustgen~) have to be checked for version number coherency before creating the binary packages
-- the release changelog has three _new/deprecated/fix_ sections filled using the GIT commit history
+
+## Release changelog
+
+- the release changelog has three _new/deprecated/fix_ sections filled using the GIT commit history.
