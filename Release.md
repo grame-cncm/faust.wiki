@@ -33,7 +33,7 @@ Then the release candidate branch can be deleted locally:
 
 And on the on the public repository:
 
-`git push origin --delete release-2.15.1`
+`git push origin --delete release-2.15.11`
 
 ## Faust and FaustLive
 
