@@ -17,7 +17,7 @@ At some point the release can be done by merging the release candidate branch ba
 
 `git tag -a 2.15.11 -m ""`
 
-And pushed on public repository:
+And pushed on the public repository:
 
 `git push origin 2.15.11` 
 
@@ -27,9 +27,13 @@ And also on master-dev:
 
 `git merge --no-ff release-2.15.11`
 
-Then the release candidate branch can be deleted:
+Then the release candidate branch can be deleted locally:
 
 `git branch -d release-2.15.11`
+
+And on the on the public repository:
+
+`git push origin --delete release-2.15.1`
 
 ## Faust and FaustLive
 
