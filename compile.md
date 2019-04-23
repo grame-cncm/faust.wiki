@@ -20,7 +20,6 @@ Single targets are available use `make` or `cmake`. These targets are:
 
 ### Targets excluded from all
 - `wasmlib`: to build libfaust as a Web Assembly library.
-- `asmjslib`: to build libfaust as a ASM JS library.
 
 These targets require the `emcc` compiler to be available from your path.
 
