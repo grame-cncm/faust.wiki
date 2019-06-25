@@ -12,7 +12,7 @@ Content
   * [Variables references](variables)
 * [Building instructions: using docker](BuildingDocker)
 * [Contribution guidelines](Contributing)
-* [Changing compiler version number guidelines](Version)
+* [Changing compiler version guidelines](Version)
 * [Commit guidelines](Commit)
 * [Release guidelines](Release)
 * [Frequently Asked Questions](Faq)
