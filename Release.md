@@ -31,7 +31,7 @@ Then the release candidate branch can be deleted locally:
 
 `git branch -d release-2.15.11`
 
-And on the on the public repository:
+And on the public repository:
 
 `git push origin --delete release-2.15.11`
 
