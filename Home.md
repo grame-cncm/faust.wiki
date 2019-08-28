@@ -13,6 +13,7 @@ Content
 * [Building instructions: using docker](BuildingDocker)
 * [Contribution guidelines](Contributing)
 * [Changing compiler version guidelines](Version)
+* [Merging libraries submodule guidelines](libraries)
 * [Commit guidelines](Commit)
 * [Release guidelines](Release)
 * [Frequently Asked Questions](Faq)
