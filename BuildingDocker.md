@@ -1,5 +1,5 @@
 
-Compiling the FAUST project: using Docker.
+Compiling the FAUST project: using Docker
 ======================================================================
 
 
