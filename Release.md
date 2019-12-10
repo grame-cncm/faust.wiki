@@ -9,7 +9,7 @@ A release is prepared from the master-dev branch. A release candidate branch is 
 
 `git push --set-upstream origin release-2.15.11`
 
-`... do some release fix commits...`
+`... do some release fix commits...` (that is commits that need to be part of the final published version)
 
 At some point the release can be done by merging the release candidate branch back in the master branch, where a tag is also added:
 
