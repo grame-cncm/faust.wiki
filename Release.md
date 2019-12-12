@@ -17,8 +17,6 @@ At some point the release can be done by merging the release candidate branch ba
 
 `git merge --no-ff release-2.15.11`
 
-`git tag -a 2.15.11 -m ""`
-
 And pushed on the public repository:
 
 `git push origin 2.15.11` 
