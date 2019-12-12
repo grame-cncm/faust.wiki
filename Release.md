@@ -19,7 +19,7 @@ At some point the release can be done by merging the release candidate branch ba
 
 And pushed on the public repository:
 
-`git push origin 2.15.11` 
+`git push` 
 
 And also on master-dev: 
 
