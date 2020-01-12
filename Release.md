@@ -44,4 +44,4 @@ And on the public repository:
 
 - the release changelog has three _new/deprecated/fix_ sections filled using the GIT commit history.
 
-- the release changeling should have a special section describing the libraries
+- the release changelog should have a special section describing the libraries
