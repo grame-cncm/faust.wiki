@@ -28,6 +28,11 @@ These targets require the `emcc` compiler to be available from your path.
 - `ioslib`: to build libfaust library in static mode for iOS.
 
 
+### Getting help with make
+~~~
+$ make help
+~~~
+
 ### Invoking targets from cmake
 The general form to invoke a target using cmake commands is the following:
 ~~~
