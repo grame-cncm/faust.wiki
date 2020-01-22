@@ -18,6 +18,6 @@ Note that a standard `Makefile` is provided, that is actually an overlay over cm
 
 * [Building steps](steps)
 * [Compiling using make or cmake](compile)
-* [Installation](install)
+* [Installation](Install)
 
 ----
