@@ -4,7 +4,7 @@ Compiling the FAUST project: the simple way.
 
 ## Compilation and Installation
 
-Since release 2.5.18, Faust compilation and installation is based on cmake. For details about compilation, you should look at the [build/README.md](https://github.com/grame-cncm/faust/blob/master-dev/build/README.md) file.
+Since release 2.5.18, Faust compilation and installation is based on cmake. For details about compilation, you should look at the [build/README.md](https://github.com/grame-cncm/faust/tree/master-dev/build) file.
 
 ### Getting the source code
 
