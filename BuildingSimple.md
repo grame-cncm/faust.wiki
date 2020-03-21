@@ -1,5 +1,5 @@
 
-Compiling the FAUST project: the simple way.
+Compiling the FAUST project: the simple way
 ======================================================================
 
 ## Compilation and Installation
