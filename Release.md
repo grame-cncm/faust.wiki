@@ -5,9 +5,9 @@ A release is prepared from the master-dev branch. A release candidate branch is 
 
 `git checkout master-dev `
 
-`git checkout -b release-2.15.11`
+`git checkout -b release-2.27.1`
 
-`git push --set-upstream origin release-2.15.11`
+`git push --set-upstream origin release-2.27.1`
 
 `... do some release fix commits...` (that is commits that need to be part of the final published version)
 
@@ -15,7 +15,7 @@ At some point the release can be done by merging the release candidate branch ba
 
 `git checkout master`
 
-`git merge --no-ff release-2.15.11`
+`git merge --no-ff release-2.27.1`
 
 And pushed on the public repository:
 
@@ -25,15 +25,15 @@ And also on master-dev:
 
 `git checkout master-dev`
 
-`git merge --no-ff release-2.15.11`
+`git merge --no-ff release-2.27.1`
 
 Then the release candidate branch can be deleted locally:
 
-`git branch -d release-2.15.11`
+`git branch -d release-2.27.1`
 
 And on the public repository:
 
-`git push origin --delete release-2.15.11`
+`git push origin --delete release-2.27.1`
 
 ## Faust and FaustLive
 
