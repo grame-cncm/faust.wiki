@@ -11,7 +11,7 @@ A release is prepared from the master-dev branch. A release candidate branch is 
 
 `... do some release fix commits...` (that is commits that need to be part of the final published version)
 
-`raise the release number (like 2.27.2) and create a tag before doing then final release` 
+Raise the release number (like 2.27.2) and create a tag before doing then final release.
 
 At some point the release can be done by merging the release candidate branch back in the master branch, where a tag is also added:
 
