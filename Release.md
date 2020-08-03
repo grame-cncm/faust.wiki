@@ -13,7 +13,7 @@ Do some release fix commits... (that is commits that need to be part of the fina
 
 Raise the release number (like 2.27.2) and create a tag before doing then final release.
 
-At some point the release can be done by merging the release candidate branch back in the master branch, where a tag is also added:
+At some point the release can be done by merging the release candidate branch back in the master branch:
 
 `git checkout master`
 
