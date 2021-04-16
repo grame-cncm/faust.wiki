@@ -7,4 +7,6 @@ For developers, GIT commits can be prefixed by:
 - **[DEPRECATED]:**  to indicate a removed feature
 - **[FIX]:**  to indicate a bug fix
 
-Those indications will be used when preparing the Changelog at release time.
+Those indications will be used when preparing the Changelog at release time. 
+
+The GitHub repository is configured so that each commit enforce **linear** history. So be sure to use `git pull --rebase` when synchronising your local repository.
