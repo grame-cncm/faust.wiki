@@ -9,4 +9,4 @@ For developers, GIT commits can be prefixed by:
 
 Those indications will be used when preparing the Changelog at release time. 
 
-The GitHub repository is configured so that each commit enforce **linear** history. So be sure to use `git pull --rebase` when synchronising your local repository.
+The GitHub repository is configured so that each commit enforces **linear** history. So be sure to use `git pull --rebase` when synchronising your local repository.
