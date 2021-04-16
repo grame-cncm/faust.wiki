@@ -4,7 +4,7 @@ Compiling the FAUST project: advanced settings.
 
 ### Prerequisites
 - you must have [cmake](https://cmake.org/) version 3.7.2 or greater installed.
-- you must have [LLVM](http://llvm.org/) version 3.8 or greater installed to compile the llvm backend.
+- you must have [LLVM](http://llvm.org/) version 8.0 or greater installed to compile the LLVM backend.
 - you must have [libmicrohttpd](https://www.gnu.org/software/libmicrohttpd/) installed to compile the http library.
 
 ----
