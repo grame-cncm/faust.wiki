@@ -25,7 +25,7 @@ To build Faust on MacOSX or Linux, just run the following commands from the root
 
 This will compile the Faust compiler only, with a set of backends that do not have additional dependencies (so the LLVM backend will **not be compiled**). Use `make help` to see what other targets can be used from the toplevel Makefile.
 
-To refine compilation for more specific cases, go to the `build` folder and see the [build/README.md](build/README.md) file.
+To refine compilation for more specific cases, go to the `build` folder and see the [build/README.md](https://github.com/grame-cncm/faust/tree/master-dev/build) file.
 
 ### Windows
 Using the [MSYS2](http://www.msys2.org/) environment, building steps on Windows are similar to Linux and MacOSX:
