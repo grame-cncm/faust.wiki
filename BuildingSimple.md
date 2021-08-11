@@ -12,9 +12,8 @@ In order to compile Faust on your machine you can either download the latest rel
 
 	git clone https://github.com/grame-cncm/faust.git
 	cd faust
-	git submodule update --init
-
-The last step `git submodule update --init` is a new one. This is due to the fact that the Faust libraries have been moved to an [independent github repository](https://github.com/grame-cncm/faustlibraries.git). This repository is a submodule of the Faust repository (as well as some other Faust related projects).
+	
+The Faust libraries have been moved to an [independent github repository](https://github.com/grame-cncm/faustlibraries.git). This repository is a submodule of the Faust repository (as well as some other Faust related projects). The [Oboe project](https://github.com/google/oboe) used for the Android architecture, is also used as a submodule (at two different locations in the source tree). These 3 submodules will be downloaded the first time the `make` command is used.
 
 ### Linux and MacOSX
 
