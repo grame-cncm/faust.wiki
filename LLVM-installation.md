@@ -14,6 +14,6 @@ Available versions for llvm:
  	mp-llvm-devel
  	none
 ```
-* And you can chose the version you want to install: `sudo port select llvm mp-llvm-11`
+* You can chose the version you want to install: `sudo port select llvm mp-llvm-11`
 
-* And now `llvm-config` should now be available.
+* Now `llvm-config` should now be available.
