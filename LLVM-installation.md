@@ -6,12 +6,12 @@
 
 * Then `sudo port select llvm ` gives something like: 
 
-* Available versions for llvm:
-* 	mp-llvm-10
-* 	mp-llvm-11
-* 	mp-llvm-12 (active)
-* 	mp-llvm-devel
-* 	none
+` Available versions for llvm:`
+ 	`mp-llvm-10`
+	`mp-llvm-11`
+ 	`mp-llvm-12 (active)`
+ 	`mp-llvm-devel`
+ 	`none`
 
 * And you can chose the version you want to install: `sudo port select llvm mp-llvm-11`
 
