@@ -1,8 +1,8 @@
 # Installing LLVM on macOS 
 
-* Better use macports in our experience, install LLVM first : https://ports.macports.org/search/?q=llvm&name=on
+* Better use [macports](https://www.macports.org) in our experience, [install LLVM](https://ports.macports.org/search/?q=llvm&name=on) first.
 
-* Install `llvm-select` https://ports.macports.org/port/llvm_select/
+* Install [llvm-select](https://ports.macports.org/port/llvm_select/)
 
 * Then `sudo port select llvm ` gives something like: 
 
