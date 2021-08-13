@@ -1,6 +1,6 @@
 # Installing LLVM on macOS 
 
-* Better use [macports](https://www.macports.org) in our experience, [install LLVM](https://ports.macports.org/search/?q=llvm&name=on) first.
+* Better use [macports](https://www.macports.org) in our experience, [install LLVM](https://ports.macports.org/search/?q=llvm&name=on) first
 
 * Install [llvm-select](https://ports.macports.org/port/llvm_select/)
 
