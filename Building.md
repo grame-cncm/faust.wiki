@@ -20,4 +20,7 @@ Note that a standard `Makefile` is provided, that is actually an overlay over cm
 * [Compiling using make or cmake](compile)
 * [Installation](Install)
 
-----
+### Tools
+
+Assuming you have compiled and installed the LLVM backend (so using `make developer` or `make all` for instance), you can compile and install [additional tools](https://github.com/grame-cncm/faust/tree/master-dev/tools/benchmark) by doing:
+- `make benchmark && sudo make devinstall` in the Faust folder  
