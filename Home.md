@@ -15,5 +15,6 @@ Content
 * [Merging libraries submodule guidelines](libraries)
 * [Commit guidelines](Commit)
 * [Release guidelines](Release)
+* [Developing architecture files guidelines](architectures)
 * [Contribution guidelines](Contributing)
 * [Frequently Asked Questions](Faq)
