@@ -9,7 +9,7 @@
 ``` 
 Available versions for llvm:
  	mp-llvm-10
-	mp-llvm-11`
+	mp-llvm-11
  	mp-llvm-12 (active)
  	mp-llvm-devel
  	none
