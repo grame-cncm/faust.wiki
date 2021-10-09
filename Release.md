@@ -7,7 +7,7 @@ Release guidelines
  
 ### Libraries 
  
--  Be sure to merge latest version of the Faust libraries**.
+-  Be sure to merge the latest version of the Faust libraries.
 
 ### Releasing
  
