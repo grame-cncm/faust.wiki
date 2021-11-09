@@ -27,11 +27,18 @@ This will compile the Faust compiler only, with a set of backends that do not ha
 To refine compilation for more specific cases, go to the `build` folder and see the [build/README.md](https://github.com/grame-cncm/faust/tree/master-dev/build) file.
 
 ### Windows
+
 Using the [MSYS2](http://www.msys2.org/) environment, building steps on Windows are similar to Linux and MacOSX:
 
 	make
 	sudo make install
 
 For other environments or options, go to the `build` folder and see the [build/README.md](https://github.com/grame-cncm/faust/tree/master-dev/build)
+
+Using Visual Studio, in build folder:
+
+	./MakeRelease.bat win64
+
+- uninstall old Faust version, install the new one.
 
 ----
