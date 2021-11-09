@@ -39,6 +39,6 @@ Using Visual Studio, in build folder:
 
 	./MakeRelease.bat win64
 
-- uninstall old Faust version, install the new one.
+Uninstall old Faust version, install the new one.
 
 ----
