@@ -1,5 +1,5 @@
 Release guidelines
------------------------
+-------------------
 
 ### Testing 
 
@@ -54,3 +54,9 @@ And on the public repository:
 
 - the release changelog has three _new/deprecated/fix_ sections filled using the GIT commit history
 - the release changelog should have a special section describing the libraries
+
+## Updating the documentation
+
+- regenerate the [Faust Compiler Options](https://faustdoc.grame.fr/manual/options/) page using the `make options` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
+
+ - regenerate the [faust2[...] Tools](https://faustdoc.grame.fr/manual/tools/) page using the `make tools` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
