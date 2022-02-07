@@ -7,7 +7,7 @@ Release guidelines
  
 ### Libraries 
  
--  Be sure to merge the latest version of the Faust libraries. Check [this page](https://faustlibraries.grame.fr/contributing/#library-deployment)
+-  Be sure to merge the latest version of the Faust libraries. Check [this page](https://faustlibraries.grame.fr/contributing/#library-deployment) to possibly update libraries in several additional projects
 
 ### Releasing
  
