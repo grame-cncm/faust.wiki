@@ -60,3 +60,5 @@ And on the public repository:
 - regenerate the [Faust Compiler Options](https://faustdoc.grame.fr/manual/options/) page using the `make options` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
 
  - regenerate the [faust2[...] Tools](https://faustdoc.grame.fr/manual/tools/) page using the `make tools` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
+
+ - regenerate the [examples](https://faustdoc.grame.fr/examples/ambisonics/) page using the `make examples` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
