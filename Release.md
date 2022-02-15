@@ -19,7 +19,7 @@ A release is prepared from the master-dev branch. A release candidate branch is 
 
 - `git push --set-upstream origin release-2.27.1`
 
-Be sure to use a **fresh clone** of the release to create the macOS packages!
+**WARING**: be sure to use a **fresh clone** of the release to create the macOS packages! Check the faustgen~ [How to compile](https://github.com/grame-cncm/faust/tree/master-dev/embedded/faustgen#how-to-compile) section.
 
 Do some release fix commits... (that is commits that need to be part of the final published version). **[Create a tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (like 2.27.1-rc1) each time needed, and use the 2.27.1 tag for the final version**. At some point the release can be done by merging the release candidate branch back in the master branch:
 
