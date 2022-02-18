@@ -9,7 +9,7 @@ Release guidelines
  
 -  be sure to merge the latest version of the Faust libraries. Check [this page](https://faustlibraries.grame.fr/contributing/#library-deployment) to possibly update libraries in several additional projects
 
-### Preparing package
+### Preparing packages
 
  - check the [faustgen~ on macOS specific requirement](https://github.com/grame-cncm/faust/blob/master-dev/embedded/faustgen/README.md#how-to-compile) 
 
