@@ -13,7 +13,7 @@ Release guidelines
 
  - **WARING**: be sure to use a **fresh clone** of the release to create the macOS packages! 
 
- - check the faustgen~ [How to compile](https://github.com/grame-cncm/faust/tree/master-dev/embedded/faustgen#how-to-compile) section.
+ - check the faustgen~ [How to compile](https://github.com/grame-cncm/faust/tree/master-dev/embedded/faustgen#how-to-compile) section
 
  - use **Packaging targets** in `faust/build`, like `make package` and/or `make release`
 
