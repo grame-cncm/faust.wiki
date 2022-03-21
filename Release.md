@@ -1,15 +1,15 @@
 Release guidelines
 -------------------
 
+### Libraries 
+ 
+-  be sure to merge the latest version of the Faust libraries. Check [this page](https://faustlibraries.grame.fr/contributing/#library-deployment) to possibly update libraries in several additional projects
+
 ### Testing 
 
 - be sure to have compiled and installed the tools with: `make benchmark && sudo make devinstall`
 - test all DSP samples in tests/compile-tests with `make interp` (at least) and `make trace`
  
-### Libraries 
- 
--  be sure to merge the latest version of the Faust libraries. Check [this page](https://faustlibraries.grame.fr/contributing/#library-deployment) to possibly update libraries in several additional projects
-
 ### Preparing packages
 
  - **WARING**: be sure to use a **fresh clone** of the release to create the macOS packages! 
