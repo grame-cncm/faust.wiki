@@ -3,6 +3,7 @@ Release guidelines
 
 ### Testing 
 
+- be sure to have compiled and installed the tools with: `make benchmark && sudo make devinstall`
 - test all DSP samples in tests/compile-tests with `make interp` (at least) and `make trace`
  
 ### Libraries 
