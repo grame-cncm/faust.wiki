@@ -27,7 +27,6 @@ A release is prepared from the master-dev branch. A release candidate branch is 
 Do some release fix commits... (that is commits that need to be part of the final published version). **[Create a tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (like 2.27.1-rc1) each time needed, and use the 2.27.1 tag for the final version**. At some point the release can be done by merging the release candidate branch back in the master branch:
 
 - `git checkout master`
-
 - `git merge --no-ff release-2.27.1`
 
 And pushed on the public repository:
@@ -37,7 +36,6 @@ And pushed on the public repository:
 And also on master-dev: 
 
 - `git checkout master-dev`
-
 - `git merge --no-ff release-2.27.1`
 
 Then the release candidate branch can be deleted locally:
@@ -61,7 +59,5 @@ And on the public repository:
 ## Updating the documentation
 
 - regenerate the [Faust Compiler Options](https://faustdoc.grame.fr/manual/options/) page using the `make options` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
-
  - regenerate the [faust2[...] Tools](https://faustdoc.grame.fr/manual/tools/) page using the `make tools` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
-
  - regenerate the [examples](https://faustdoc.grame.fr/examples/ambisonics/) pages using the `make examples` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
