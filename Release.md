@@ -7,7 +7,7 @@ Release guidelines
 
 ### Documantation 
 
-- regenerate and update age `faust-quick-reference.pdf` file in the `documentation` folder and in FaustLive 
+- regenerate and update the `faust-quick-reference.pdf` file in the `documentation` folder and in FaustLive 
 
 ### Testing 
 
