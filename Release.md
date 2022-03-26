@@ -5,6 +5,10 @@ Release guidelines
  
 -  be sure to merge the latest version of the Faust libraries. Check [this page](https://faustlibraries.grame.fr/contributing/#library-deployment) to possibly update libraries in several additional projects
 
+### Documantation 
+
+- regenerate and update age `faust-quick-reference.pdf` file in the `documentation` folder and in FaustLive 
+
 ### Testing 
 
 - be sure to have compiled and installed the tools with: `make benchmark && sudo make devinstall`
