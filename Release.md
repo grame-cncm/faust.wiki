@@ -8,6 +8,9 @@ Release guidelines
 ### Documentation 
 
 - regenerate and update the `faust-quick-reference.pdf` file in the `documentation` folder and in FaustLive 
+- regenerate the [Faust Compiler Options](https://faustdoc.grame.fr/manual/options/) page using the `make options` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
+ - regenerate the [faust2[...] Tools](https://faustdoc.grame.fr/manual/tools/) page using the `make tools` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
+ - regenerate the [examples](https://faustdoc.grame.fr/examples/ambisonics/) pages using the `make examples` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
 
 ### Testing 
 
@@ -19,12 +22,12 @@ Release guidelines
 - we try to release Faust and FaustLive together at the same time, to keep version coherency in the compilation chain
 - all _install_ and _changelog_ file (for FaustLive and faustgen~) have to be checked for version number coherency before creating the binary packages
 
-### Preparing packages
+### Building packages
 
  - **WARING**: be sure to use a **fresh clone** of the release to create the macOS packages! 
  - check the faustgen~ [How to compile](https://github.com/grame-cncm/faust/tree/master-dev/embedded/faustgen#how-to-compile) section
  - on macOS, use packaging targets in `faust/build`, like `make package` and/or `make release`
- - on Windows (user Parallels VM) in `faust/build`, run `MakeRelease.bat win64` (creating the `win64` folder if not already existing)
+ - on Windows (using Parallels VM) in `faust/build`, run `MakeRelease.bat win64` (creating the `win64` folder if not already existing)
 
 ### Release branch
  
@@ -35,6 +38,8 @@ A release is prepared from the master-dev branch. A release candidate branch is 
 - `git push --set-upstream origin release-2.27.1`
 
 Do some release fix commits... (that is commits that need to be part of the final published version). **[Create a tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (like 2.27.1-rc1) each time needed, and use the 2.27.1 tag for the final version**. At some point the release can be done by merging the release candidate branch back in the master branch:
+
+### Finishing
 
 - `git checkout master`
 - `git merge --no-ff release-2.27.1`
@@ -60,9 +65,3 @@ And on the public repository:
 
 - the release changelog has three _new/deprecated/fix_ sections filled using the GIT commit history
 - the release changelog should have a special section describing the libraries
-
-## Updating the documentation
-
-- regenerate the [Faust Compiler Options](https://faustdoc.grame.fr/manual/options/) page using the `make options` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
- - regenerate the [faust2[...] Tools](https://faustdoc.grame.fr/manual/tools/) page using the `make tools` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
- - regenerate the [examples](https://faustdoc.grame.fr/examples/ambisonics/) pages using the `make examples` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
