@@ -21,7 +21,7 @@ Release guidelines
  - on macOS, use packaging targets in `faust/build`, like `make package` and/or `make release`
  - on Windows (user Parallels VM) in `faust/build`, run `MakeRelease.bat win64` (creating the `win64` folder if not already existing)
 
-### Releasing
+### Release branch
  
 A release is prepared from the master-dev branch. A release candidate branch is started:
 
