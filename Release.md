@@ -14,6 +14,11 @@ Release guidelines
 - be sure to have compiled and installed the tools with: `make benchmark && sudo make devinstall`
 - test all DSP samples in tests/compile-tests with `make interp` (at least) and `make trace`
  
+### Faust and FaustLive
+
+- we try to release Faust and FaustLive together at the same time, to keep version coherency in the compilation chain
+- all _install_ and _changelog_ file (for FaustLive and faustgen~) have to be checked for version number coherency before creating the binary packages
+
 ### Preparing packages
 
  - **WARING**: be sure to use a **fresh clone** of the release to create the macOS packages! 
@@ -50,11 +55,6 @@ Then the release candidate branch can be deleted locally:
 And on the public repository:
 
 - `git push origin --delete release-2.27.1`
-
-## Faust and FaustLive
-
-- we try to release Faust and FaustLive together at the same time, to keep version coherency in the compilation chain
-- all _install_ and _changelog_ file (for FaustLive and faustgen~) have to be checked for version number coherency before creating the binary packages
 
 ## Release changelog
 
