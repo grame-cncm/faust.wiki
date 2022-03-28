@@ -18,7 +18,8 @@ Release guidelines
 
  - **WARING**: be sure to use a **fresh clone** of the release to create the macOS packages! 
  - check the faustgen~ [How to compile](https://github.com/grame-cncm/faust/tree/master-dev/embedded/faustgen#how-to-compile) section
- - use **Packaging targets** in `faust/build`, like `make package` and/or `make release`
+ - on macOS, use **Packaging targets** in `faust/build`, like `make package` and/or `make release`
+ - on Windows (user Parallels VM) in `faust/build`, run `MakeRelease.bat win64` (creating the `win64 folder if not existing)
 
 ### Releasing
  
