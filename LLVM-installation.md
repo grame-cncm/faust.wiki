@@ -24,5 +24,5 @@ Available versions for llvm:
 
 - do `brew install llvm`
 
-On M1 chipset-based systems, homebrew does not automatically link llvm into user space, so an additional
+- on M1 chipset-based systems, homebrew does not automatically link llvm into user space, so an additional
 `brew link --force llvm` is needed
