@@ -1,6 +1,8 @@
 # Installing LLVM on macOS 
 
-* Better use [macports](https://www.macports.org) in our experience, [install LLVM](https://ports.macports.org/search/?q=llvm&name=on) first
+## Installation with [macports](https://www.macports.org) 
+
+* [install LLVM](https://ports.macports.org/search/?q=llvm&name=on) first
 
 * Then install [llvm-select](https://ports.macports.org/port/llvm_select/)
 
@@ -16,4 +18,11 @@ Available versions for llvm:
 ```
 * You can chose the version you want to install: `sudo port select llvm mp-llvm-11`
 
-* Now `llvm-config` should now be available.
+* Now `llvm-config` should now be available
+
+## Installation with [brew](https://brew.sh/index_fr) 
+
+- do `brew install llvm`
+
+On M1 chipset-based systems, homebrew does not automatically link llvm into user space, so an additional
+`brew link --force llvm` is needed
