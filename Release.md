@@ -27,7 +27,7 @@ Release guidelines
  - **WARNING**: be sure to use a **fresh clone** of the release to create the macOS packages! 
  - check the faustgen~ [How to compile](https://github.com/grame-cncm/faust/tree/master-dev/embedded/faustgen#how-to-compile) section
  - on macOS, use packaging targets in `faust/build`, like `make package` and/or `make release`
- - on Windows (using Parallels VM) in `faust/build`, run `MakeRelease.bat win64` (creating the `win64` folder if not already existing)
+ - on Windows (using Parallels VM) in `faust/build`, run `MakeRelease.bat win64` (creating the `win64` folder if not already existing). Be sure to synchronise the submodule (using "Submodule update" when synchronising with Tortoise Git).
 
 ### Release branch
  
