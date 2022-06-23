@@ -35,7 +35,6 @@ The `-C file` option instructs cmake to populate the cache using the file given 
 
 Note that once the backends have been selected, they won't change unless you specify another backend file.
 
-
 ## Review compiled backends
 
 On output of the project generation, cmake prints a list of all the backends that will be compiled for each component. Below you have an example of this output:
@@ -72,3 +71,7 @@ Embedded backends:
 Build with LLVM version 14.0.5
 Copyright (C) 2002-2022, GRAME - Centre National de Creation Musicale. All rights reserved.
 ~~~
+
+## Example of specific targets
+
+- `make cmake BACKENDS=interp.cmake TARGETS=interp.cmake` allows to build the libfaust library only with the Interp backend only
