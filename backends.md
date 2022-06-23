@@ -40,19 +40,16 @@ Note that once the backends have been selected, they won't change unless you spe
 
 On output of the project generation, cmake prints a list of all the backends that will be compiled for each component. Below you have an example of this output:
 ~~~
--- In target faust: include ASMJS backend
 -- In target faust: include C backend
 -- In target faust: include CPP backend
 -- In target faust: include OCPP backend
 -- In target faust: include WASM backend
--- In target staticlib: include ASMJS backend
 -- In target staticlib: include C backend
 -- In target staticlib: include CPP backend
 -- In target staticlib: include OCPP backend
 -- In target staticlib: include WASM backend
 -- In target staticlib: include LLVM backend
 -- In target wasmlib: include WASM backend
--- In target asmjslib: include ASMJS backend
 ~~~
 
 Note also that the command `faust -v` prints the list of embedded backends only e.g.:
