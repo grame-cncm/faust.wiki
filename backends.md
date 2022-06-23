@@ -10,7 +10,6 @@ The backends selection is described using `backends files` which are actually cm
 - the faust compiler,
 - the libfaust static library,
 - the libfaust dynamic library,
-- the libfaust asmjs library,
 - the libfaust wasm library
 
 For example, the following selects the ASMJS backend for the asmjs library, the cpp backend for the compiler and the faust static and dynamic libraries and discards the interpreter backend.
