@@ -8,7 +8,7 @@ Release guidelines
 ### Documentation 
 
 - in the [faustdoc](https://github.com/grame-cncm/faustdoc) project, update and regenerate the `faust-quick-reference.pdf` file, then copy it Faust `documentation` folder and in FaustLive 
-- regenerate the [Faust Compiler Options](https://faustdoc.grame.fr/manual/options/) page using the `make options` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile)
+- regenerate the [Faust Compiler Options](https://faustdoc.grame.fr/manual/options/) page using the `make options` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile) of the [faustdoc](https://github.com/grame-cncm/faustdoc) project
  - regenerate the [faust2[...] Tools](https://faustdoc.grame.fr/manual/tools/) page using the `make tools` target in [this makefile] of the [faustdoc](https://github.com/grame-cncm/faustdoc) project(https://github.com/grame-cncm/faustdoc/blob/master/Makefile) of the [faustdoc](https://github.com/grame-cncm/faustdoc) project
  - regenerate the [examples](https://faustdoc.grame.fr/examples/ambisonics/) pages using the `make examples` target in [this makefile](https://github.com/grame-cncm/faustdoc/blob/master/Makefile) of the [faustdoc](https://github.com/grame-cncm/faustdoc) project
 
