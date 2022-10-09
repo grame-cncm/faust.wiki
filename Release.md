@@ -14,7 +14,7 @@ Release guidelines
 
 ### Testing 
 
-- be sure to test [Box/Signal API](https://github.com/grame-cncm/faust/tree/master-dev/tools/benchmark) tests
+- be sure to run [Box/Signal API](https://github.com/grame-cncm/faust/tree/master-dev/tools/benchmark) tests
 - be sure to test [tests/llvm-tests](https://github.com/grame-cncm/faust/tree/master-dev/tests/llvm-tests)
 - be sure to have compiled and installed the tools with: `make benchmark && sudo make devinstall`
 - test all DSP samples in tests/compile-tests with `make interp` (at least) and `make trace`
