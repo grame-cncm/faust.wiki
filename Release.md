@@ -21,7 +21,7 @@ Release guidelines
  
 ### Faust and FaustLive
 
-- we try to release Faust and FaustLive together at the same time, to keep version coherency in the compilation chain
+- we try to release Faust and [FaustLive](https://github.com/grame-cncm/faustlive) together at the same time, to keep version coherency in the compilation chain
 - all _install_ and _changelog_ file (for FaustLive and faustgen~) have to be checked for version number coherency before creating the binary packages
 
 ### Building packages
