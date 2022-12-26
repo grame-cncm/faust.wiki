@@ -24,11 +24,11 @@ Release guidelines
 - we try to release Faust and [FaustLive](https://github.com/grame-cncm/faustlive) together at the same time, to keep version coherency in the compilation chain
 - all _install_ and _changelog_ file (for FaustLive and faustgen~) have to be checked for version number coherency before creating the binary packages
 
-### Building packages
+### Building and testing packages
 
  - **WARNING**: be sure to use a **fresh clone** of the release to create the macOS packages! 
  - check the faustgen~ [How to compile](https://github.com/grame-cncm/faust/tree/master-dev/embedded/faustgen#how-to-compile) section
- - on macOS, use packaging targets in `faust/build`, like `make package` and/or `make release`
+ - on macOS, use packaging targets in `faust/build`, like `make package` and/or `make release`. **Check with `otool -L` that binaries do not have local dependancies.**
  - on Windows (using Parallels VM) in `faust/build`, run `MakeRelease.bat win64` (creating the `win64` folder if not already existing). Be sure to synchronise the submodules (using "Submodule update" when synchronising with Tortoise Git).
 
 ### Release branch
