@@ -14,7 +14,6 @@ The backends selection is described using `backends files` which are actually cm
 
 For example, the following selects the ASMJS backend for the asmjs library, the cpp backend for the compiler and the faust static and dynamic libraries and discards the interpreter backend.
 ~~~
-set ( ASMJS_BACKEND  ASMJS                    CACHE STRING  "Include ASMJS backend" FORCE )
 set ( CPP_BACKEND    COMPILER STATIC DYNAMIC  CACHE STRING  "Include CPP backend"       FORCE )
 set ( INTERP_BACKEND OFF                      CACHE STRING  "Include INTERPRETER backend" FORCE )
 ~~~
