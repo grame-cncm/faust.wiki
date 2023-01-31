@@ -52,23 +52,20 @@ On output of the project generation, cmake prints a list of all the backends tha
 
 Note also that the command `faust -v` prints the list of embedded backends only e.g.:
 ~~~
-FAUST Version 2.41.1
+FAUST Version 2.57.7
 Embedded backends: 
    DSP to C
    DSP to C++
+   DSP to Cmajor
    DSP to CSharp
    DSP to DLang
-   DSP to FIR
-   DSP to Interpreter
    DSP to Java
+   DSP to JAX
    DSP to Julia
-   DSP to LLVM IR
    DSP to old C++
    DSP to Rust
-   DSP to SOUL
    DSP to WebAssembly (wast/wasm)
-Build with LLVM version 14.0.5
-Copyright (C) 2002-2022, GRAME - Centre National de Creation Musicale. All rights reserved.
+Copyright (C) 2002-2023, GRAME - Centre National de Creation Musicale. All rights reserved. 
 ~~~
 
 ## Example of specific targets
