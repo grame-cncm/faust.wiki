@@ -66,7 +66,7 @@ And on the public repository:
 
 ### Building and testing packages (since may 2023)
 
-- the release is built using the [libfaust](https://github.com/grame-cncm/faust/actions) GitHub action. It uses precompiled LLVM and libsndfile binaries, compile everything, creates the packages, and create a draft release.
+- the release is built using the [libfaust](https://github.com/grame-cncm/faust/actions) GitHub action. It uses precompiled LLVM and libsndfile binaries, compiles everything, creates the packages, and creates a draft release.
 
 ## Release changelog
 
