@@ -8,10 +8,9 @@ The compilation process takes place in 2 phases:
 
 ## Project generation
 
-This is the step where you choose what you want to include in your project and to compile in a second step. The faust compiler, the OSC and HTTP libraries are included by default but you can add (or remove) the faust libraries (static or dynamic versions). You can also choose the form of your project : a Makefile, an Xcode or Visual Studio project, or any of the generator provided by cmake on your platform.
+This is the step where you choose what you want to include in your project and to compile in a second step. The faust compiler, the OSC and HTTP libraries are included by default but you can add (or remove) the faust libraries (static or dynamic versions). You can also choose the form of your project: a Makefile, an Xcode or Visual Studio project, or any of the generator provided by cmake on your platform.
 
 You may think of this step as the definition of the targets that will be available from your project. Note that at this step, you also choose the **faust backends** that you want to include in the different components (compiler and faust libraries). See the [backends](backends) section for more details.
-
 
 #### The project form and location
 
@@ -37,13 +36,10 @@ $ cd macos
 $ cmake .. -G Xcode
 ~~~
 
-
 ### The project targets
 
 Targets included into your projects are specified using a configuration file located in the `targets` folder. The Makefile provides a `TARGETS` option to control these settings. By default, `TARGETS=regular.cmake`, which includes the faust compiler and the OSC and HTTPD static libraries.
 You can freely customize these files or use your own settings file.
-
-
 
 ### Re-generate the project
 
@@ -58,7 +54,6 @@ Equivalent call with cmake has the following form:
 $ cd faustdir
 $ cmake .. [optional cmake options]
 ~~~
-
 
 ### Miscellaneous project configuration targets
 - `make verbose` : activates the printing of the exact command that is run at each make step
