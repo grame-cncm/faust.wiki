@@ -63,5 +63,5 @@ $ cmake .. [optional cmake options]
 ### Miscellaneous project configuration targets
 - `make verbose` : activates the printing of the exact command that is run at each make step
 - `make silent` : reverts what make verbose did.
-- `make universal` : [MacOSX only] creates universal binaries (x86_64 and arm64)
-- `make native` : [MacOSX only] reverts native only binaries (default state).
+- `make universal` : [macOS only] creates universal binaries (x86_64 and arm64)
+- `make native` : [macOS only] reverts native only binaries (default state).
