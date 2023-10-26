@@ -2,7 +2,7 @@
 
 - rebase `wasm2-june23-rebase` branch on `master-dev`
 - recompile `wasm2-june23-rebase` branch
-- manually copy the generated `libfaust-wasm.wasm`, `libfaust-wasm.js` and `libfaust-wasm.data` files build/lib/ in [faustwasm](https://github.com/grame-cncm/faustwasm/tree/master/libfaust-wasm) project
+- manually copy the generated `libfaust-wasm.wasm`, `libfaust-wasm.js` and `libfaust-wasm.data` files form `build/lib/`folder in [faustwasm](https://github.com/grame-cncm/faustwasm/tree/master/libfaust-wasm) project
 - build faustwasm and publish it on NPM (with `npm publish`)
 - update [Faust Editor](https://github.com/grame-cncm/fausteditor) and deploy it (done with a GitHub action when pushing)
 - update [FaustPlaytGround](https://github.com/grame-cncm/faustplayground) and deploy (done with a GitHub action when pushing)
