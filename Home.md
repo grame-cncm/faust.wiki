@@ -17,4 +17,5 @@ Content
 * [Release guidelines](Release)
 * [Developing architecture files guidelines](architectures)
 * [Contribution guidelines](Contributing)
+* [Synchronising Web tools](Synchronising)
 * [Frequently Asked Questions](Faq)
