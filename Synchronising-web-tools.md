@@ -1,7 +1,7 @@
 ### Synchronising web tools
 
 - recompile `master-dev` branch
-- manually copy the generated `libfaust-wasm.wasm`, `libfaust-wasm.js` and `libfaust-wasm.data` files form `build/lib/` folder in [faustwasm](https://github.com/grame-cncm/faustwasm/tree/master/libfaust-wasm) project
+- manually copy the generated `libfaust-wasm.wasm`, `libfaust-wasm.js` and `libfaust-wasm.data` files from `build/lib/` folder in [faustwasm](https://github.com/grame-cncm/faustwasm/tree/master/libfaust-wasm) project
 - update, build `faustwasm` and publish it on NPM (with `npm publish`)
 - update [Faust Editor](https://github.com/grame-cncm/fausteditor) and deploy it (done with a GitHub action when pushing)
 - update [FaustPlayground](https://github.com/grame-cncm/faustplayground) and deploy (done with a GitHub action when pushing)
