@@ -26,8 +26,11 @@ Release guidelines
 
 ### Building and testing packages (obsolete since may 2023)
 
+ - check the faustgen~ [How to compile](https://github.com/grame-cncm/faust/tree/master-dev/embedded/faustgen#how-to-compile) section, **in particular the version numbering section**.
+
+### Building and testing packages (obsolete since may 2023)
+
  - **WARNING**: be sure to use a **fresh clone** of the release to create the macOS packages! 
- - check the faustgen~ [How to compile](https://github.com/grame-cncm/faust/tree/master-dev/embedded/faustgen#how-to-compile) section
  - on macOS, use packaging targets in `faust/build`, like `make package` and/or `make release`. **Check with `otool -L` that binaries (like `faust`, `dynamic-faust`, `faustgen~`...) do not have local dependencies.**
  - on Windows (using Parallels VM) in `faust/build`, run `MakeRelease.bat win64` (creating the `win64` folder if not already existing). Be sure to synchronise the submodules (using "Submodule update" when synchronising with Tortoise Git).
 
