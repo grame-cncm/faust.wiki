@@ -3,11 +3,11 @@ Contribution guidelines
 
 This document sets out the methods and practices for contributing to the Faust project.
 
-### How to contribute
+## How to contribute
 
 Please use the "Pull Request" mechanism for proposing contributions to the code base.
 
-#### Brief overview of this process:
+### Brief overview of this process
 
 Fork your own copy of Faust to your repository and create a dedicated branch from the `faust:master-dev` branch for your developments.
 Make your changes. You can commit to your branch as many times as you like.
