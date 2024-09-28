@@ -33,6 +33,7 @@ HTTPDYNAMIC            | off         | _Include Faust HTTPD dynamic library_
 USE_LLVM_CONFIG        | on          | _makes use of llvm-config to scan LLVM settings_
 |                      |             | _when off, cmake try to use llvm-config.cmake (if any)_
 LLVM_CONFIG            | llvm-config | _to use an alternate llvm-config name or path_
+LINK_LLVM_STATIC       | on          | _to link statically/dynamically with LLVM_
 LIBMICROHTTPD_CFLAGS   | off         | _to be used for manuel libmicrohttpd C flags settings_
 LIBMICROHTTPD_LDFLAGS  | off         | _to be used for manuel libmicrohttpd link flags settings_
 |                      |             | _note that both variables must be in use to take effect_
