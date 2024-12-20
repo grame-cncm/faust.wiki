@@ -36,12 +36,14 @@ The next step is to assign a serial number (using the `serial` method on `Tree`)
 
 This technique ensures the determinism of the compiler! 
 
-Additionally, a set of intermediate text traces during compilation allows for the verification of a large number of properties in a stable and therefore useful manner, and these traces are used to validate each significant evolution in the compilation chain. In faust/tests/impulse-tests, look at the following targets:
+Additionally, a set of intermediate text traces during compilation allows for the verification of a large number of properties in a stable and therefore useful manner, and these traces are used to validate each significant evolution in the compilation chain. In `faust/tests/impulse-tests`, look at the following targets:
 
-- 'test-box'               : test box creation intermediate step
-- 'test-signal'            : test signal creation intermediate step
-- 'test-type'              : test signal typing intermediate step
-- 'test-fir'               : test FIR intermediate step
-- 'test-cpp'               : test C++ generation step
+` 'test-box' : test box creation intermediate step`
 
+` 'test-signal' : test signal creation intermediate step`
 
+` 'test-type' : test signal typing intermediate step`
+
+` 'test-fir' : test FIR intermediate step`
+
+` 'test-cpp' : test C++ generation step`
