@@ -32,7 +32,13 @@ Until version 2.71.1, the Faust compiler was non-deterministic, meaning that for
 
 Thanks to [this contribution](https://github.com/grame-cncm/faust/pull/1054), which introduces a plugin for the Clang compiler to instrument the code during compilation, it is now possible to detect all uses of comparisons on specific categories of pointers (explicitly described in the plugin) and display a corresponding trace.
 
-The next step is to assign a serial number (using the `serial` method on `Tree`) to each pointer allocation and use this number to implement a custom comparison, which will then be systematically applied wherever necessary. The `CTreeComparator` comparator has to be used in `map` or `set` containers when they use a `Tree` pointer as the key. Look at [this commit](https://github.com/grame-cncm/faust/commit/5ad5720e1dc0b92f90ddd16319ddb0d01cecb400). The `make debug` target can be used to check all uses of `Tree` and be sure the use of `Tree` pointers keeps the correct property.
+The next step is to assign a serial number (using the `serial` method on `Tree`) to each pointer allocation and use this number to implement a custom comparison, which will then be systematically applied wherever necessary. The `CTreeComparator` comparator has to be used in `map` or `set` containers when they use a `Tree` pointer as the key. Look at [this commit](https://github.com/grame-cncm/faust/commit/5ad5720e1dc0b92f90ddd16319ddb0d01cecb400). 
+
+The `make debug` target can be used to check all uses of `Tree` and be sure the use of `Tree` pointers keeps the correct property. The following kind of lines can be used:
+
+`export LLVM_DIR=/opt/local/libexec/llvm-19/lib/cmake/llvm`
+
+`export Clang_DIR=/opt/local/libexec/llvm-19/lib/cmake/clang`
 
 This technique ensures the determinism of the compiler! 
 
