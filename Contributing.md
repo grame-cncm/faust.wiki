@@ -58,7 +58,7 @@ inline bool less<CTree*>::operator()(const CTree* lhs, const CTree* rhs) const
 };
 ```
 
-allows us to customise the generic `std::less<CTree*>` which will be used in `map` or `set` containers when they use a `Tree` pointer as the key. Look at [this commit](https://github.com/grame-cncm/faust/commit/b92fe3f8d0e4e57c13a404e94a55c9596992aeaa). 
+allows us to customise the generic `std::less<CTree*>` to be used in `map` or `set` containers when they use a `Tree` pointer as the key. Look at [this commit](https://github.com/grame-cncm/faust/commit/b92fe3f8d0e4e57c13a404e94a55c9596992aeaa). 
 
 The `make debug` target can be used to check all uses of `Tree` and be sure the use of `Tree` pointers keeps the correct property. The following kind of lines may have to be used:
 
