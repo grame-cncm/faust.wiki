@@ -56,7 +56,6 @@ inline bool less<CTree*>::operator()(const CTree* lhs, const CTree* rhs) const
     return lhs->serial() < rhs->serial();
 }
 };
-
 ```
 
 allows us to customise the generic `std::less<CTree*>` which will be used in `map` or `set` containers when they use a `Tree` pointer as the key. Look at [this commit](https://github.com/grame-cncm/faust/commit/b92fe3f8d0e4e57c13a404e94a55c9596992aeaa). 
