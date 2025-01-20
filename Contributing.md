@@ -32,9 +32,9 @@ Until version 2.71.1, the Faust compiler was non-deterministic, meaning that for
 
 Thanks to [this contribution](https://github.com/grame-cncm/faust/pull/1054), which introduces a plugin for the Clang compiler to instrument the code during compilation, it is now possible to detect all uses of comparisons on specific categories of pointers (explicitly described in the plugin) and display a corresponding trace.
 
-The next step is to assign a serial number (using the `serial` method on `Tree`) to each pointer allocation and use the `serial()` method to implement a custom comparison, which will then be systematically applied wherever necessary (like for instance in the [list.cpp](https://github.com/grame-cncm/faust/blob/master-dev/compiler/tlib/list.cpp) or [patternmatcher.cpp](https://github.com/grame-cncm/faust/blob/master-dev/compiler/patternmatcher/patternmatcher.cpp) files. 
+The next step is to assign a serial number (using the `serial` method on `Tree`) to each pointer allocation and use the `serial()` method to implement a custom comparison, which will then be systematically applied wherever necessary (like for instance in the [list.cpp](https://github.com/grame-cncm/faust/blob/master-dev/compiler/tlib/list.cpp) or [patternmatcher.cpp](https://github.com/grame-cncm/faust/blob/master-dev/compiler/patternmatcher/patternmatcher.cpp) files). 
 
-The following code:
+Then the following code:
 
 ```
 namespace std {
