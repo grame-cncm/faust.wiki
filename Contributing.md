@@ -32,7 +32,34 @@ Until version 2.71.1, the Faust compiler was non-deterministic, meaning that for
 
 Thanks to [this contribution](https://github.com/grame-cncm/faust/pull/1054), which introduces a plugin for the Clang compiler to instrument the code during compilation, it is now possible to detect all uses of comparisons on specific categories of pointers (explicitly described in the plugin) and display a corresponding trace.
 
-The next step is to assign a serial number (using the `serial` method on `Tree`) to each pointer allocation and use this number to implement a custom comparison, which will then be systematically applied wherever necessary. The `CTreeComparator` comparator has to be used in `map` or `set` containers when they use a `Tree` pointer as the key. Look at [this commit](https://github.com/grame-cncm/faust/commit/5ad5720e1dc0b92f90ddd16319ddb0d01cecb400). 
+The next step is to assign a serial number (using the `serial` method on `Tree`) to each pointer allocation and use the `serial()` method to implement a custom comparison, which will then be systematically applied wherever necessary (like for instance in the [list.cpp](https://github.com/grame-cncm/faust/blob/master-dev/compiler/tlib/list.cpp) or [patternmatcher.cpp](https://github.com/grame-cncm/faust/blob/master-dev/compiler/patternmatcher/patternmatcher.cpp) files. 
+
+The following code:
+
+```
+namespace std {
+
+// The std::less <CTree*>comparison function is redefined to provide an unique and stable ordering
+// for all CTree instances and so maintain determinism.
+template <>
+struct less<CTree*> {
+    bool operator()(const CTree* lhs, const CTree* rhs) const;
+};
+
+} 
+
+// The comparison function relies on lhs->serial() which provides an unique and stable ordering
+// for all CTree instances and so maintain determinism.
+namespace std {
+inline bool less<CTree*>::operator()(const CTree* lhs, const CTree* rhs) const
+{
+    return lhs->serial() < rhs->serial();
+}
+};
+
+```
+
+allows us to customise the generic `std::less<CTree*>` which will be used in `map` or `set` containers when they use a `Tree` pointer as the key. Look at [this commit](https://github.com/grame-cncm/faust/commit/b92fe3f8d0e4e57c13a404e94a55c9596992aeaa). 
 
 The `make debug` target can be used to check all uses of `Tree` and be sure the use of `Tree` pointers keeps the correct property. The following kind of lines may have to be used:
 
