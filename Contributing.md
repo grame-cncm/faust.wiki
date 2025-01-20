@@ -30,6 +30,8 @@ We will then review your submission. If you are asked to make changes, you can p
 
 Until version 2.71.1, the Faust compiler was non-deterministic, meaning that for the same DSP program, the generated C++ code (or other backends) could vary slightly from one execution to another, even though the behavior (i.e., the calculation of the sequence of samples produced during execution) remained unchanged. This lack of determinism was caused by the use of pointers in the internal tree structures (used for the compiler’s different ASTs), comparisons on the pointers themselves, as well as the use of these pointers in STL data structures like `map` or `set`, which rely on a comparison operator for the keys.
 
+### Keeping determinism
+
 Thanks to [this contribution](https://github.com/grame-cncm/faust/pull/1054), which introduces a plugin for the Clang compiler to instrument the code during compilation, it is now possible to detect all uses of comparisons on specific categories of pointers (explicitly described in the plugin) and display a corresponding trace.
 
 The next step is to assign a serial number (using the `serial` method on `Tree`) to each pointer allocation and use the `serial()` method to implement a custom comparison, which will then be systematically applied wherever necessary (like for instance in the [list.cpp](https://github.com/grame-cncm/faust/blob/master-dev/compiler/tlib/list.cpp) or [patternmatcher.cpp](https://github.com/grame-cncm/faust/blob/master-dev/compiler/patternmatcher/patternmatcher.cpp) files). 
@@ -67,6 +69,8 @@ The `make debug` target can be used to check all uses of `Tree` and be sure the 
 `export Clang_DIR=/opt/local/libexec/llvm-19/lib/cmake/clang`
 
 This technique ensures the determinism of the compiler! 
+
+### Testing determinism
 
 Additionally, a set of intermediate text traces during compilation allows for the verification of a large number of properties in a stable and therefore useful manner, and these traces are used to validate each significant evolution in the compilation chain. In `faust/tests/impulse-tests`, look at the following targets:
 
