@@ -1,3 +1,5 @@
+## Test Faust component
+
 <faust-editor>
 <!--
 import("stdfaust.lib");
