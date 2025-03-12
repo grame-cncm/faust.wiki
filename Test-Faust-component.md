@@ -43,5 +43,4 @@ process = no.noise : fi.resonlp(ctFreq,q,gain)*t <: dm.zita_light;
 -->
 </faust-widget>
 
-
 <script src="https://cdn.jsdelivr.net/npm/@grame/faust-web-component@0.5.1/dist/faust-web-component.js"></script>
