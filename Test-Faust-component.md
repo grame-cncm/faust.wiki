@@ -28,6 +28,7 @@ gspat1 = _ : sp.spat(NSPEAKERS, az(0), dist(2));
 gspat2 = _ : sp.spat(NSPEAKERS, az(1), dist(3));
 
 process = _ * ingain, _ * ingain : gspat1, gspat2 :> par(n, NSPEAKERS, _ * outgain);
-/faust-widget>
+-->
+</faust-editor>
 
 <script src="https://cdn.jsdelivr.net/npm/@grame/faust-web-component@0.5.1/dist/faust-web-component.js"></script>
