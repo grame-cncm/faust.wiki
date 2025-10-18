@@ -3,7 +3,8 @@ Release guidelines
 
 ### Libraries 
  
--  be sure to merge the latest version of the Faust libraries. Check [this page](https://faustlibraries.grame.fr/contributing/#library-deployment) to possibly update libraries in several additional projects
+- tests libraries using the `make check` target at root level.
+- be sure to merge the latest version of the Faust libraries. Check [this page](https://faustlibraries.grame.fr/contributing/#library-deployment) to possibly update libraries in several additional projects
 
 ### Documentation 
 
