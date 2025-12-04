@@ -15,9 +15,11 @@ In order to compile Faust on your machine you can either download the latest rel
 	
 The Faust libraries have been moved to an [independent github repository](https://github.com/grame-cncm/faustlibraries.git). This repository is a submodule of the Faust repository (as well as some other Faust related projects). The [Oboe project](https://github.com/google/oboe) used for the Android architecture, is also used as a submodule (at two different locations in the source tree). These 3 submodules will be downloaded the first time the `make` command is used.
 
-### Linux and MacOSX
+### Linux and macOS
 
-To build Faust on MacOSX or Linux, just run the following commands from the root of the distribution:
+On macOS, you may have to installed additional packages using either [MacPorts](https://www.macports.org) or [Homebrew](https://brew.sh), like `cmake`, `pkg-config`, [libmicrohttpd](https://www.gnu.org/software/libmicrohttpd/)...
+
+To build Faust on macOS or Linux, just run the following commands from the root of the distribution:
 
 	make
 	sudo make install
@@ -28,7 +30,7 @@ To refine compilation for more specific cases, go to the `build` folder and see 
 
 ### Windows
 
-Using the [MSYS2](http://www.msys2.org/) environment, building steps on Windows are similar to Linux and MacOSX:
+Using the [MSYS2](http://www.msys2.org/) environment, building steps on Windows are similar to Linux and macOS:
 
 	make
 	sudo make install
