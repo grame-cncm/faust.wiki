@@ -17,7 +17,7 @@ The Faust libraries have been moved to an [independent github repository](https:
 
 ### Linux and macOS
 
-On macOS, you may have to install additional packages using either [MacPorts](https://www.macports.org) or [Homebrew](https://brew.sh), like `cmake`, `pkg-config`, [libmicrohttpd](https://www.gnu.org/software/libmicrohttpd/)...
+On macOS, you may have to install additional packages using either [MacPorts](https://www.macports.org) or [Homebrew](https://brew.sh), like `cmake`, `pkg-config`, `libmicrohttpd`...
 
 To build Faust on macOS or Linux, just run the following commands from the root of the distribution:
 
