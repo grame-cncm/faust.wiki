@@ -4,7 +4,7 @@ Release guidelines
 ### Libraries 
  
 - tests Faust libraries following [this section](https://faustlibraries.grame.fr/contributing/#testing-the-library).
-- be sure to merge the latest version of the Faust libraries. Check [this page](https://faustlibraries.grame.fr/contributing/#library-deployment) to possibly update libraries in several additional projects
+- be sure to [merge the latest version of the Faust libraries](https://github.com/grame-cncm/faust#libraries-and-additional-dependencies). Check [this page](https://faustlibraries.grame.fr/contributing/#library-deployment) to possibly update libraries in several additional projects
 
 ### Documentation 
 
