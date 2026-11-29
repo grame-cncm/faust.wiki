@@ -37,7 +37,7 @@ Release guidelines
 
 ### Synchronising faustwasm and related packages.
 
-- the [faustwasm] (https://github.com/grame-cncm/faustwasm) hae to be synchronised.. Use "make wasm" in the faust project to built the WebAssembly version of libfaust, then update faustwasm project.
+- the [faustwasm](https://github.com/grame-cncm/faustwasm) hae to be synchronised.. Use "make wasm" in the faust project to built the WebAssembly version of libfaust, then update faustwasm project.
 - synchronise [fausteditor](https://github.com/grame-cncm/fausteditor)
 - synchronise [faustside](https://github.com/grame-cncm/faustide)
 - synchronise [faustplayground](https://github.com/grame-cncm/faustplayground)
